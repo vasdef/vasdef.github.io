@@ -15,7 +15,7 @@ about: # https://quarto.org/docs/websites/website-about.html
       href: https://linkedin.com
 ---
 
-A little bit about me and my life. 
+A little bit about me and my life!
 
 ## Education
 
