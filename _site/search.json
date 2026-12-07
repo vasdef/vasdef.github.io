@@ -1,0 +1,23 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Vasiliy",
+    "section": "",
+    "text": "A little bit about me and my life."
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Vasiliy",
+    "section": "Education",
+    "text": "Education\nB.A. Reed College | Portland, Oregon | 2007\nPh.D. Stony Brook University  | Stony Brook, NY  2018"
+  },
+  {
+    "objectID": "index.html#experience",
+    "href": "index.html#experience",
+    "title": "Vasiliy",
+    "section": "Experience",
+    "text": "Experience\nReed College | Psychology | August 2023 - present"
+  }
+]
